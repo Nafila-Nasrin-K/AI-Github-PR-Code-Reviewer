@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+requests
+streamlit
+python-dotenv
+geminiai
+sqlalchemy
